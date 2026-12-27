@@ -1,16 +1,24 @@
+[README.md](https://github.com/user-attachments/files/36899626/README.md)
 <div align="center">
 
-<img src="banner.gif" width="100%" alt="worldw1 pixel art banner" />
+<img src="banner.gif" width="100%" alt="WW_1 (worldw1), Minecraft Developer and Website Maker" />
 
-# ww_1 Portfolio
+</div>
 
-### Minecraft Developer & Website Maker
+## About
 
-Self-taught · Java · Plugins · Websites
+I'm a self-taught developer building Minecraft plugins and websites. I focus on clean work, clear communication and solutions that fit what you need.
 
-<a href="https://github.com/worldw1?tab=repositories"><img src="https://img.shields.io/badge/PORTFOLIO-F4D03F?style=for-the-badge&logo=github&logoColor=black" alt="Portfolio" /></a>
+## Services
 
-<br><br>
+| Service | What you get |
+| --- | --- |
+| **Minecraft plugins** | Custom features for your server, written in Java |
+| **Websites** | Websites built for your project, community or business |
+
+## Tech Stack
+
+<div align="center">
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="70" height="70" alt="Java" />&nbsp;&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="60" height="60" alt="Kotlin" />&nbsp;&nbsp;&nbsp;
@@ -24,7 +32,14 @@ Self-taught · Java · Plugins · Websites
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" width="70" height="70" alt="Kubernetes" />&nbsp;&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" width="70" height="70" alt="Docker" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="70" height="70" alt="Git" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gradle/gradle-original.svg" width="70" height="70" alt="Gradle" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="70" height="70" alt="Git" />
 
 </div>
+
+## Work With Me
+
+🟢 **Open for work**
+
+Have a project in mind? Message me on Discord: `assjfjcksnf`
+
+You can also browse [my repositories](https://github.com/worldw1?tab=repositories).
