@@ -1,45 +1,36 @@
-[README.md](https://github.com/user-attachments/files/36899626/README.md)
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/worldw1/worldw1/main/banner.gif" width="100%" alt="worldw1 · Minecraft and web developer" />
+</p>
 
-<img src="banner.gif" width="100%" alt="WW_1 (worldw1), Minecraft Developer and Website Maker" />
+<p align="center">
+  <strong>Open for projects</strong> &nbsp; · &nbsp; Discord <code>assjfjcksnf</code> &nbsp; · &nbsp; <a href="https://github.com/worldw1?tab=repositories">Browse my work ↗</a>
+</p>
 
-</div>
+## Hi, I’m worldw1
 
-## About
+I’m a self-taught developer building Minecraft plugins, client mods and websites for communities. I like working on the details players notice mid-fight, like knowing when their armor is about to break without opening their inventory.
 
-I'm a self-taught developer building Minecraft plugins and websites. I focus on clean work, clear communication and solutions that fit what you need.
+## Featured projects
 
-## Services
+| [ArmorGlance ↗](https://github.com/worldw1/ArmorGlance) | [CrystalTwirl ↗](https://github.com/worldw1/CrystalTwirl) | [PaceHUD ↗](https://github.com/worldw1/PaceHUD) |
+| :--- | :--- | :--- |
+| [![Animated armor durability warning](https://raw.githubusercontent.com/worldw1/worldw1/main/armor.gif)](https://github.com/worldw1/ArmorGlance) | [![A rotating crystal](https://raw.githubusercontent.com/worldw1/worldw1/main/crystal.gif)](https://github.com/worldw1/CrystalTwirl) | [![Animated FPS counter and sprint indicator](https://raw.githubusercontent.com/worldw1/worldw1/main/pace.gif)](https://github.com/worldw1/PaceHUD) |
+| Track armor durability with color-coded warnings. | Adjust how fast end crystals spin while keeping gameplay unchanged. | Customize your FPS counter and see when sprint is active. |
 
-| Service | What you get |
+<sub>Animated illustrations of the three mods. Select a project to see its source and releases.</sub>
+
+## What I build
+
+**Minecraft plugins** · Custom Java features for servers, from gameplay mechanics to moderation tools.  
+**Websites** · Project pages and community sites that help visitors find information and get started.
+
+| Area | Tools I use |
 | --- | --- |
-| **Minecraft plugins** | Custom features for your server, written in Java |
-| **Websites** | Websites built for your project, community or business |
+| Minecraft | Java, Kotlin |
+| Web | HTML, CSS, JavaScript |
+| Data | MySQL, MongoDB, Redis |
+| Infrastructure | Git, Docker, Kubernetes |
 
-## Tech Stack
+## Work with me
 
-<div align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="70" height="70" alt="Java" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="60" height="60" alt="Kotlin" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="70" height="70" alt="HTML5" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="60" height="60" alt="JavaScript" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="70" height="70" alt="CSS3" />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" width="70" height="70" alt="MySQL" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" width="70" height="70" alt="MongoDB" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original-wordmark.svg" width="70" height="70" alt="Redis" />
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" width="70" height="70" alt="Kubernetes" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" width="70" height="70" alt="Docker" />&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="70" height="70" alt="Git" />
-
-</div>
-
-## Work With Me
-
-🟢 **Open for work**
-
-Have a project in mind? Message me on Discord: `assjfjcksnf`
-
-You can also browse [my repositories](https://github.com/worldw1?tab=repositories).
+Message me on Discord at **`assjfjcksnf`** with a short description of your project, who it’s for and your target date. For Minecraft projects, include your server software and game version.
