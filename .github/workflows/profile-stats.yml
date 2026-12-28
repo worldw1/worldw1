@@ -1,0 +1,95 @@
+name: Refresh profile charts
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile-stats.yml']
+permissions:
+  contents: write
+concurrency: profile-charts
+jobs:
+  refresh:
+    if: github.repository == 'worldw1/worldw1' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Draw public contribution charts and publish only changes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: python
+        run: |
+          import datetime as dt, json, subprocess, os
+          def api(path, data=None, method='POST'):
+              cmd=['gh','api',path]
+              if data is not None: cmd+=['-X',method,'--input','-']
+              return json.loads(subprocess.check_output(cmd,input=json.dumps(data).encode()))
+          today=dt.datetime.now(dt.timezone.utc).date()
+          days={}
+          for year in range(2026,today.year+1):
+              end=min(today,dt.date(year,12,31))
+              query='''query($from:DateTime!, $to:DateTime!){
+                user(login:"worldw1"){ contributionsCollection(from:$from,to:$to){
+                  contributionCalendar{ weeks{ contributionDays{ date contributionCount } } }
+                } }
+              }'''
+              variables={'from':f'{year}-01-01T00:00:00Z','to':f'{end}T23:59:59Z'}
+              result=api('graphql',dict(query=query,variables=variables))
+              weeks=result['data']['user']['contributionsCollection']['contributionCalendar']['weeks']
+              for week in weeks:
+                  for item in week['contributionDays']:
+                      date=dt.date.fromisoformat(item['date'])
+                      if date.year==year and date<=today: days[date]=item['contributionCount']
+          if today not in days or not sum(days.values()): raise ValueError('Incomplete contribution calendar')
+          one=dt.timedelta(days=1)
+          def streaks(calendar):
+              current=best=0
+              for day in sorted(calendar):
+                  if calendar[day]: current+=1
+                  elif day!=today: current=0
+                  best=max(best,current)
+              return current,best
+          assert streaks({today-one:1,today:0})==(1,1)
+          assert streaks({today-one*2:1,today-one:0,today:1})==(1,1)
+          current,best=streaks(days)
+          def svg(w,h,body):
+              return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}"><rect width="100%" height="100%" rx="12" fill="#101c30"/><g font-family="Arial,sans-serif">{body}</g></svg>'
+          def label(x,y,text,size=15,color='#b8cff5',anchor='middle'):
+              return f'<text x="{x}" y="{y}" font-size="{size}" text-anchor="{anchor}" fill="{color}">{text}</text>'
+          body=''
+          for x,title,value in [(95,'Contributions',sum(days.values())),(300,'Current streak',current),(505,'Longest streak',best)]:
+              if x==300: body+='<circle cx="300" cy="91" r="53" fill="none" stroke="#81dfc2" stroke-width="5"/>'
+              body+=label(x,105,value,42,'white')+label(x,174,title,19,'#81dfc2')+label(x,201,'All time' if x==95 else ('Day' if value==1 else 'Days'))
+          card=svg(600,234,body)
+          series=[today-one*i for i in reversed(range(30))]
+          counts=[days.get(d,0) for d in series]
+          peak=max(1,max(counts))
+          body=label(40,48,'Contributions over 30 days',25,'#81dfc2','start')+label(960,48,f'{sum(counts)} total   /   {counts[-1]} today',20,'#b8cff5','end')
+          for j in range(5):
+              y=90+45*j
+              body+=f'<path d="M60 {y}H960" stroke="#283e5a"/>'
+              if j in (0,4): body+=label(40,y+5,peak if j==0 else 0)
+          points=[]
+          for i,(date,count) in enumerate(zip(series,counts)):
+              x=64+i*30.7
+              points.append(f'{x:.1f},{270-count*180/peak:.1f}')
+              if i in (0,6,12,18,24,29): body+=label(x,306,date.strftime('%b %d'),17)
+          line=' '.join(points)
+          body+=f'<polygon points="64,270 {line} 954.3,270" fill="#497da8" opacity=".34"/><polyline points="{line}" fill="none" stroke="#81dfc2" stroke-width="3"/>'
+          for pt in points:
+              x,y=pt.split(',')
+              body+=f'<circle cx="{x}" cy="{y}" r="4" fill="white"/>'
+          print('UTC',today,'Today',counts[-1],'Total',sum(days.values()),'Current',current,'Best',best)
+          repo='repos/worldw1/worldw1/git/'
+          refs=api(repo+'matching-refs/heads/profile-charts')
+          parent=next((r['object']['sha'] for r in refs if r['ref']=='refs/heads/profile-charts'),None)
+          files={'streak.svg':card,'activity.svg':svg(1000,330,body)}
+          tree=api(repo+'trees',{'tree':[dict(path=k,mode='100644',type='blob',content=v) for k,v in files.items()]})['sha']
+          if parent and api(repo+'commits/'+parent)['tree']['sha']==tree:
+              print('Charts unchanged')
+          else:
+              bot=dict(name='github-actions[bot]',email='41898282+github-actions[bot]@users.noreply.github.com')
+              commit=api(repo+'commits',dict(message='Refresh public contribution charts',tree=tree,parents=[parent] if parent else [],author=bot,committer=bot))
+              if parent: api(repo+'refs/heads/profile-charts',dict(sha=commit['sha']),'PATCH')
+              else: api(repo+'refs',dict(ref='refs/heads/profile-charts',sha=commit['sha']))
