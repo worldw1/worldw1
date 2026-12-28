@@ -50,6 +50,13 @@ Sentinel works alongside GrimAC and supports private Discord alerts, manual chec
 [![GitHub followers](https://img.shields.io/github/followers/worldw1?style=flat-square&label=Followers&labelColor=19283e&color=95beff)](https://github.com/worldw1?tab=followers)
 [![Stars across public repositories](https://img.shields.io/github/stars/worldw1?style=flat-square&label=Total%20stars&labelColor=19283e&color=81dfc2)](https://github.com/worldw1?tab=repositories&sort=stargazers)
 
+<p align="center">
+  <a href="https://github.com/worldw1?tab=overview"><img width="60%" align="middle" alt="GitHub contributions, current streak and longest streak" src="https://streak-stats.demolab.com/?user=worldw1&amp;hide_border=true&amp;background=101C30&amp;ring=81DFC2&amp;fire=81DFC2&amp;currStreakLabel=81DFC2&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=B8CFF5&amp;dates=B8CFF5&amp;stroke=497DA8" /></a>
+  <a href="https://github.com/worldw1?tab=repositories"><img width="37%" align="middle" alt="Most used languages across public repositories" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=worldw1&amp;layout=compact&amp;hide_border=true&amp;bg_color=101c30&amp;title_color=81dfc2&amp;text_color=b8cff5" /></a>
+</p>
+
+<sub>Language percentages reflect code size across public repositories. Private projects are excluded.</sub>
+
 [![Recent GitHub contributions by worldw1](https://github-readme-activity-graph.vercel.app/graph?username=worldw1&bg_color=101c30&color=b8cff5&line=81dfc2&point=ffffff&area=true&area_color=497da8&hide_border=true&radius=12&custom_title=Recent%20contributions)](https://github.com/worldw1?tab=overview)
 
 ## Work with me
