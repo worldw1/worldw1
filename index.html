@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>worldw1 — Minecraft & web developer</title>
+<meta name="description" content="Minecraft plugins, client mods and community websites by worldw1. Explore Sentinel, ArmorGlance, CrystalTwirl and PaceHUD.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08111f;color:#f3f6ff;font:17px/1.6 system-ui}nav,main,footer,.inner{width:min(1120px,90%);margin:auto}nav,footer,.links{display:flex;align-items:center;gap:24px;flex-wrap:wrap}nav,footer{padding:22px 0}nav b,footer b{margin-right:auto;font-size:21px;letter-spacing:-1px}a,button{color:#98f2d6;text-decoration:none;font-weight:600;cursor:pointer}a:hover{text-decoration:underline}header{position:relative;isolation:isolate;background:linear-gradient(#122443,#6687af);overflow:hidden}canvas,header:after{position:absolute;inset:0;width:100%;height:100%;z-index:-2;image-rendering:pixelated}header:after{content:"";background:linear-gradient(90deg,#071326ed,transparent 85%);z-index:-1}.inner{padding:clamp(76px,10vw,144px) 0}h1,h2,h3{line-height:1.06;letter-spacing:-.055em;margin:16px 0}h1{font-size:clamp(56px,10vw,132px)}h2{font-size:clamp(36px,5vw,66px)}h3{font-size:26px}small{font: bold 13px monospace;color:#98f2d6;letter-spacing:2px;text-transform:uppercase}p{max-width:48ch;color:#bdcde4;margin:14px 0 24px}.inner p{color:white;font-size:clamp(20px,2.6vw,31px);line-height:1.35;max-width:29ch}.btn,button{font:600 16px system-ui;display:inline-block;background:#98f2d6;color:#09192d;border:0;padding:14px 20px;border-radius:8px}section{padding:72px 0;border-bottom:1px solid #283950}.feature,.grid{display:grid;align-items:center;grid-template-columns:4fr 5fr;gap:42px}.grid{grid-template-columns:repeat(3,1fr);gap:22px;align-items:start;margin-top:36px}img{display:block;width:100%;border-radius:14px}figure{margin:0}figcaption,footer{color:#9dafc8;font-size:14px}figcaption{margin-top:12px}article img{transition:transform .25s}article:hover img{transform:translateY(-5px)}article p{margin-bottom:0}#motion{position:absolute;bottom:16px;right:5%;background:#08111fd9;color:white;font-size:13px;padding:9px 13px}#contact{background:radial-gradient(ellipse at 95% 90%,#153453,transparent 58%)}@media(max-width:780px){.feature,.grid{grid-template-columns:1fr}nav{gap:14px;font-size:14px}section{padding:46px 0}.grid{gap:36px}.inner{padding-bottom:100px}header:after{background:#08152b66}}@media(prefers-reduced-motion:reduce){article:hover img{transform:none}}
+</style>
+<nav><b>◈ worldw1</b><a href="#work">Work</a><a href="#contact">Contact</a><a href="https://github.com/worldw1">GitHub ↗</a></nav>
+<header><canvas aria-hidden="true"></canvas><div class="inner"><small>Open for commissions</small><h1>worldw1</h1><p>I build Minecraft plugins, client mods and websites for multiplayer communities.</p><div class="links"><a class="btn" href="#work">Explore projects ↓</a><a href="#contact">Get in touch</a></div></div><button id="motion">Pause motion</button></header>
+<main><section class="feature" id="work"><div><small>Featured plugin · Paper 1.21.11</small><h2>Sentinel</h2><p>Was that crystal break automated, or did several actions reach the server at once? Sentinel helps staff compare combat timing with ping and server health before acting on an alert.</p><div class="links"><a href="https://worldw1.github.io/Sentinel/">Read the guide ↗</a><a href="https://github.com/worldw1/Sentinel/releases/latest">Download ↓</a></div></div>
+<figure><img src="review.gif" alt="Illustrated network check showing a short latency spike"><figcaption>Network check illustration · Sample data</figcaption></figure></section>
+<section><small>Client mods</small><h2>In the middle of a fight</h2><div class="grid">
+<article><a href="https://github.com/worldw1/ArmorGlance"><img src="armor.gif" alt=""><h3>ArmorGlance ↗</h3></a><p>Spot low durability before a piece of armor breaks.</p></article>
+<article><a href="https://github.com/worldw1/CrystalTwirl"><img src="crystal.gif" alt=""><h3>CrystalTwirl ↗</h3></a><p>Set the rotation speed of end crystals without changing gameplay.</p></article>
+<article><a href="https://github.com/worldw1/PaceHUD"><img src="pace.gif" alt=""><h3>PaceHUD ↗</h3></a><p>See your frame rate and sprint state at a glance.</p></article>
+</div></section><section id="contact"><small>Available for projects</small><h2>What are you building?</h2><p>Send me your idea and target date on Discord. For Minecraft projects, include the game version and server software.</p><div class="links"><b>assjfjcksnf</b><button id="copy">Copy Discord username</button></div></section></main>
+<footer><b>worldw1</b><a href="https://github.com/worldw1?tab=repositories">All repositories ↗</a><a href="#">Back to top ↑</a></footer>
+<script>
+const c=document.querySelector('canvas'),g=c.getContext('2d'),motion=document.querySelector('#motion'),copy=document.querySelector('#copy')
+let playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,time=0
+const rnd=i=>Math.abs(Math.sin(i*418.32)*842.1)%1
+function draw(){
+ const w=c.width=Math.ceil(c.clientWidth/3),h=c.height=Math.ceil(c.clientHeight/3)
+ for(let i=0;i<100;i++){g.fillStyle='rgba(220,245,255,'+(.56+.4*Math.sin(time+i))+')';g.fillRect(rnd(i)*w,rnd(i+130)*h*.55,1,1)}
+ g.fillStyle='#fff1ce';g.beginPath();g.arc(w*.77,h*.31,Math.min(w*.085,h*.14),0,7);g.fill()
+ for(let j=0;j<4;j++){
+ for(let x=0;x<w;x++){
+ let y=Math.floor(h*(.56+j*.115+.09*Math.sin(x*.04+j*3)+.05*Math.sin(x*.092+j)+.02*Math.cos(x*.21)+rnd(x)*.015))
+ g.fillStyle=['#6886ab','#395375','#1b354c','#0a1c2c'][j];g.fillRect(x,y,1,h)
+ if(j<1&&y<h*.51){g.fillStyle='#cfdfef';g.fillRect(x,y,1,(h*.51-y)*.62+rnd(x)*4)}
+ if(j>1&&x%7===0){let r=6+Math.floor(rnd(x+j)*25);for(let k=0;k<r;k++){let b=Math.floor(k*.18);g.fillRect(x-b,y-r+k,2*b+1,1)}}
+ }}
+ g.fillStyle='#bcffe3';for(let i=1;i<34;i++)g.fillRect((rnd(i)*w+time*3)%w,h*(.58+rnd(100+i)*.4)+5*Math.sin(i+time),1,1)
+}
+function sync(){
+ motion.textContent=playing?'Pause motion':'Play motion'
+ document.querySelectorAll('img').forEach(img=>{if(!img.dataset.file)img.dataset.file=img.getAttribute('src');img.src=playing?img.dataset.file:img.dataset.file.replace('.gif','.png')})
+ draw()
+}
+motion.onclick=()=>{playing=!playing;sync()};sync();onresize=draw;setInterval(()=>{if(playing&&!document.hidden){time+=.08;draw()}},80)
+copy.onclick=async()=>{try{await navigator.clipboard.writeText('assjfjcksnf');copy.textContent='Copied!'}catch{copy.textContent='Select the username to copy'}setTimeout(()=>copy.textContent='Copy Discord username',2500)}
+</script></html>
