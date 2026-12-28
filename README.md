@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <strong>Open for projects</strong> &nbsp; · &nbsp; Discord <code>assjfjcksnf</code> &nbsp; · &nbsp; <a href="https://github.com/worldw1?tab=repositories">Browse my work ↗</a>
+  <a href="https://worldw1.github.io/worldw1/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp; <a href="#work-with-me"><img align="middle" alt="Open for commissions" src="https://img.shields.io/badge/Commissions-Open-81dfc2?style=flat-square&amp;labelColor=19283e" /></a> &nbsp; · &nbsp; Discord <code>assjfjcksnf</code> &nbsp; · &nbsp; <a href="https://github.com/worldw1?tab=repositories">Browse my work ↗</a>
 </p>
 
-## Hi, I’m worldw1
+![I build Minecraft plugins, multiplayer HUDs and community websites](https://raw.githubusercontent.com/worldw1/worldw1/main/intro.gif)
 
 I’m a self-taught developer building Minecraft plugins, client mods and websites for communities. I like working on the details players notice mid-fight, like knowing when their armor is about to break without opening their inventory.
 
@@ -19,6 +19,10 @@ I’ve worked on hundreds of private projects. Here are a few public ones you ca
 [![Sentinel build](https://img.shields.io/github/actions/workflow/status/worldw1/Sentinel/release.yml?branch=main&style=flat-square&label=Release%20build&labelColor=19283e&color=95beff)](https://github.com/worldw1/Sentinel/actions/workflows/release.yml)
 
 **A combat anti-cheat for Paper 1.21.11.** I built Sentinel to help moderators investigate fast crystal breaks, anchor sequences and totem swaps. Staff can compare an alert with the player’s ping and server performance before deciding whether to act.
+
+[![Illustration of a player latency spike](https://raw.githubusercontent.com/worldw1/worldw1/main/review.gif)](https://worldw1.github.io/Sentinel/)
+
+<sub>Illustrated example with sample data. Run <code>/sentinel check Alex network</code> to collect ping and tick performance in game.</sub>
 
 Sentinel works alongside GrimAC and supports private Discord alerts, manual checks and optional updates.
 
@@ -38,12 +42,7 @@ Sentinel works alongside GrimAC and supports private Discord alerts, manual chec
 **Minecraft plugins** · Custom Java features for servers, from gameplay mechanics to moderation tools.  
 **Websites** · Project pages and community sites that help visitors find information and get started.
 
-| Area | Tools I use |
-| --- | --- |
-| Minecraft | Java, Kotlin |
-| Web | HTML, CSS, JavaScript |
-| Data | MySQL, MongoDB, Redis |
-| Infrastructure | Git, Docker, Kubernetes |
+![Java, Kotlin, HTML, CSS, JavaScript, MySQL, MongoDB, Redis, Git, Docker and Kubernetes](https://skillicons.dev/icons?i=java,kotlin,html,css,js,mysql,mongodb,redis,git,docker,kubernetes&theme=dark)
 
 ## GitHub activity
 
@@ -58,6 +57,10 @@ Sentinel works alongside GrimAC and supports private Discord alerts, manual chec
 <sub>Language percentages reflect code size across public repositories. Private projects are excluded.</sub>
 
 [![Recent GitHub contributions by worldw1](https://github-readme-activity-graph.vercel.app/graph?username=worldw1&bg_color=101c30&color=b8cff5&line=81dfc2&point=ffffff&area=true&area_color=497da8&hide_border=true&radius=12&custom_title=Recent%20contributions)](https://github.com/worldw1?tab=overview)
+
+### GitHub achievements
+
+<a href="https://github.com/worldw1?achievement=pull-shark&amp;tab=achievements"><img height="68" align="middle" src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" alt="Pull Shark" /> Pull Shark</a> &nbsp;&nbsp; <a href="https://github.com/worldw1?achievement=quickdraw&amp;tab=achievements"><img height="68" align="middle" src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" alt="Quickdraw" /> Quickdraw</a>
 
 ## Work with me
 
