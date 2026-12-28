@@ -10,7 +10,21 @@
 
 I’m a self-taught developer building Minecraft plugins, client mods and websites for communities. I like working on the details players notice mid-fight, like knowing when their armor is about to break without opening their inventory.
 
-## Featured projects
+I’ve worked on hundreds of private projects. Here are a few public ones you can download, explore and try on your own server or client.
+
+## Featured project · [Sentinel](https://github.com/worldw1/Sentinel)
+
+[![Latest Sentinel release](https://img.shields.io/github/v/release/worldw1/Sentinel?style=flat-square&label=Release&labelColor=19283e&color=95beff)](https://github.com/worldw1/Sentinel/releases/latest)
+[![Release asset downloads](https://img.shields.io/github/downloads/worldw1/Sentinel/total?style=flat-square&label=Asset%20downloads&labelColor=19283e&color=81dfc2)](https://github.com/worldw1/Sentinel/releases)
+[![Sentinel build](https://img.shields.io/github/actions/workflow/status/worldw1/Sentinel/release.yml?branch=main&style=flat-square&label=Release%20build&labelColor=19283e&color=95beff)](https://github.com/worldw1/Sentinel/actions/workflows/release.yml)
+
+**A combat anti-cheat for Paper 1.21.11.** I built Sentinel to help moderators investigate fast crystal breaks, anchor sequences and totem swaps. Staff can compare an alert with the player’s ping and server performance before deciding whether to act.
+
+Sentinel works alongside GrimAC and supports private Discord alerts, manual checks and optional updates.
+
+[Download Sentinel ↗](https://github.com/worldw1/Sentinel/releases/latest) &nbsp; · &nbsp; [Read the guide](https://worldw1.github.io/Sentinel/) &nbsp; · &nbsp; [View source](https://github.com/worldw1/Sentinel/tree/main/src)
+
+## Minecraft client mods
 
 | [ArmorGlance ↗](https://github.com/worldw1/ArmorGlance) | [CrystalTwirl ↗](https://github.com/worldw1/CrystalTwirl) | [PaceHUD ↗](https://github.com/worldw1/PaceHUD) |
 | :--- | :--- | :--- |
@@ -30,6 +44,13 @@ I’m a self-taught developer building Minecraft plugins, client mods and websit
 | Web | HTML, CSS, JavaScript |
 | Data | MySQL, MongoDB, Redis |
 | Infrastructure | Git, Docker, Kubernetes |
+
+## GitHub activity
+
+[![GitHub followers](https://img.shields.io/github/followers/worldw1?style=flat-square&label=Followers&labelColor=19283e&color=95beff)](https://github.com/worldw1?tab=followers)
+[![Stars across public repositories](https://img.shields.io/github/stars/worldw1?style=flat-square&label=Total%20stars&labelColor=19283e&color=81dfc2)](https://github.com/worldw1?tab=repositories&sort=stargazers)
+
+[![Recent GitHub contributions by worldw1](https://github-readme-activity-graph.vercel.app/graph?username=worldw1&bg_color=101c30&color=b8cff5&line=81dfc2&point=ffffff&area=true&area_color=497da8&hide_border=true&radius=12&custom_title=Recent%20contributions)](https://github.com/worldw1?tab=overview)
 
 ## Work with me
 
