@@ -30,12 +30,27 @@ Sentinel works alongside GrimAC and supports private Discord alerts, manual chec
 
 ## Minecraft client mods
 
+![Minecraft Java 1.21.11](https://img.shields.io/badge/Minecraft-1.21.11-81dfc2?style=flat-square&labelColor=19283e) ![Fabric client mods](https://img.shields.io/badge/Fabric-Client%20side-95beff?style=flat-square&labelColor=19283e) ![Java 21](https://img.shields.io/badge/Java-21-ffcf72?style=flat-square&labelColor=19283e)
+
+I build small mods that work independently. Pick the ones you want, install [Fabric API](https://modrinth.com/mod/fabric-api/versions?g=1.21.11) and drop the JARs into your instance’s `mods` folder.
+
+### New for exploring and building
+
+| Mod | In game | Download |
+| :-- | :-- | :-- |
+| [**LensDrift**](https://github.com/worldw1/LensDrift) | Hold C to zoom smoothly. Scroll to adjust the view. | [![Download LensDrift](https://img.shields.io/badge/JAR-1.0.0-95beff?style=flat-square&labelColor=19283e)](https://github.com/worldw1/LensDrift/raw/refs/heads/main/LensDrift-1.0.0.jar) |
+| [**MealMeter**](https://github.com/worldw1/MealMeter) | Preview hunger recovery and estimated saturation before eating. | [![Download MealMeter](https://img.shields.io/badge/JAR-1.0.0-ffcf72?style=flat-square&labelColor=19283e)](https://github.com/worldw1/MealMeter/raw/refs/heads/main/MealMeter-1.0.0.jar) |
+| [**StackSignal**](https://github.com/worldw1/StackSignal) | Check spare blocks before the stack in your hand runs out. | [![Download StackSignal](https://img.shields.io/badge/JAR-1.0.0-81dfc2?style=flat-square&labelColor=19283e)](https://github.com/worldw1/StackSignal/raw/refs/heads/main/StackSignal-1.0.0.jar) |
+
+### Combat and performance
+
+
 | [ArmorGlance ↗](https://github.com/worldw1/ArmorGlance) | [CrystalTwirl ↗](https://github.com/worldw1/CrystalTwirl) | [PaceHUD ↗](https://github.com/worldw1/PaceHUD) |
 | :--- | :--- | :--- |
 | [![Animated armor durability warning](https://raw.githubusercontent.com/worldw1/worldw1/main/armor.gif)](https://github.com/worldw1/ArmorGlance) | [![A rotating crystal](https://raw.githubusercontent.com/worldw1/worldw1/main/crystal.gif)](https://github.com/worldw1/CrystalTwirl) | [![Animated FPS counter and sprint indicator](https://raw.githubusercontent.com/worldw1/worldw1/main/pace.gif)](https://github.com/worldw1/PaceHUD) |
 | Track armor durability with color-coded warnings. | Adjust how fast end crystals spin while keeping gameplay unchanged. | Customize your FPS counter and see when sprint is active. |
 
-<sub>Animated illustrations of the three mods. Select a project to see its source and releases.</sub>
+<sub>Animated illustrations of ArmorGlance, CrystalTwirl and PaceHUD. Select a project to see its source and releases.</sub>
 
 ## What I build
 
