@@ -62,39 +62,39 @@ Click an illustrated preview for the mod download or release. Requires Java 21 a
 
 ### Crystal kit
 
-| [CrystalStock](https://github.com/worldw1/CrystalStock) | [TotemCount · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/TotemCount-1.0.0-source.zip) | [PearlPulse · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PearlPulse-1.0.0-source.zip) |
+| [CrystalStock](https://github.com/worldw1/CrystalStock) | [TotemCount · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/TotemCount-1.0.0-source.zip) | [PearlPulse](https://github.com/worldw1/PearlPulse) |
 | :---: | :---: | :---: |
-| [![CrystalStock](https://raw.githubusercontent.com/worldw1/CrystalStock/main/preview.gif)](https://github.com/worldw1/CrystalStock/releases/latest) | [![TotemCount](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/TotemCount.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/TotemCount-1.0.0.jar) | [![PearlPulse](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PearlPulse.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PearlPulse-1.0.0.jar) |
+| [![CrystalStock](https://raw.githubusercontent.com/worldw1/CrystalStock/main/preview.gif)](https://github.com/worldw1/CrystalStock/releases/latest) | [![TotemCount](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/TotemCount.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/TotemCount-1.0.0.jar) | [![PearlPulse](https://raw.githubusercontent.com/worldw1/PearlPulse/main/preview.gif)](https://github.com/worldw1/PearlPulse/releases/latest) |
 
 ### Combat timers and gear
 
-| [ShieldStatus · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ShieldStatus-1.0.0-source.zip) | [CombatClock](https://github.com/worldw1/CombatClock) | [PotionFlow · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PotionFlow-1.0.0-source.zip) |
+| [ShieldStatus](https://github.com/worldw1/ShieldStatus) | [CombatClock](https://github.com/worldw1/CombatClock) | [PotionFlow](https://github.com/worldw1/PotionFlow) |
 | :---: | :---: | :---: |
-| [![ShieldStatus](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ShieldStatus.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ShieldStatus-1.0.0.jar) | [![CombatClock](https://raw.githubusercontent.com/worldw1/CombatClock/main/preview.gif)](https://github.com/worldw1/CombatClock/releases/latest) | [![PotionFlow](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PotionFlow.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PotionFlow-1.0.0.jar) |
+| [![ShieldStatus](https://raw.githubusercontent.com/worldw1/ShieldStatus/main/preview.gif)](https://github.com/worldw1/ShieldStatus/releases/latest) | [![CombatClock](https://raw.githubusercontent.com/worldw1/CombatClock/main/preview.gif)](https://github.com/worldw1/CombatClock/releases/latest) | [![PotionFlow](https://raw.githubusercontent.com/worldw1/PotionFlow/main/preview.gif)](https://github.com/worldw1/PotionFlow/releases/latest) |
 
 ### Visual effects
 
-| [HitTint · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/HitTint-1.0.0-source.zip) | [HandView · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/HandView-1.0.0-source.zip) | [PopEffects · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PopEffects-1.0.0-source.zip) |
+| [HitTint](https://github.com/worldw1/HitTint) | [HandView](https://github.com/worldw1/HandView) | [PopEffects](https://github.com/worldw1/PopEffects) |
 | :---: | :---: | :---: |
-| [![HitTint](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/HitTint.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/HitTint-1.0.0.jar) | [![HandView](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/HandView.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/HandView-1.0.0.jar) | [![PopEffects](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PopEffects.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PopEffects-1.0.0.jar) |
+| [![HitTint](https://raw.githubusercontent.com/worldw1/HitTint/main/preview.gif)](https://github.com/worldw1/HitTint/releases/latest) | [![HandView](https://raw.githubusercontent.com/worldw1/HandView/main/preview.gif)](https://github.com/worldw1/HandView/releases/latest) | [![PopEffects](https://raw.githubusercontent.com/worldw1/PopEffects/main/preview.gif)](https://github.com/worldw1/PopEffects/releases/latest) |
 
 ### Input and connection
 
-| [KeyPulse](https://github.com/worldw1/KeyPulse) | [BetterPing](https://github.com/worldw1/BetterPing) | [SmoothSwap · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/SmoothSwap-1.0.0-source.zip) |
+| [KeyPulse](https://github.com/worldw1/KeyPulse) | [BetterPing](https://github.com/worldw1/BetterPing) | [SmoothSwap](https://github.com/worldw1/SmoothSwap) |
 | :---: | :---: | :---: |
-| [![KeyPulse](https://raw.githubusercontent.com/worldw1/KeyPulse/main/preview.gif)](https://github.com/worldw1/KeyPulse/releases/latest) | [![BetterPing](https://raw.githubusercontent.com/worldw1/BetterPing/main/preview.gif)](https://github.com/worldw1/BetterPing/releases/latest) | [![SmoothSwap](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/SmoothSwap.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/SmoothSwap-1.0.0.jar) |
+| [![KeyPulse](https://raw.githubusercontent.com/worldw1/KeyPulse/main/preview.gif)](https://github.com/worldw1/KeyPulse/releases/latest) | [![BetterPing](https://raw.githubusercontent.com/worldw1/BetterPing/main/preview.gif)](https://github.com/worldw1/BetterPing/releases/latest) | [![SmoothSwap](https://raw.githubusercontent.com/worldw1/SmoothSwap/main/preview.gif)](https://github.com/worldw1/SmoothSwap/releases/latest) |
 
 ### Everyday tools
 
-| [ChatClean](https://github.com/worldw1/ChatClean) | [ScreenshotPlus · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ScreenshotPlus-1.0.0-source.zip) | [InventorySearch · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/InventorySearch-1.0.0-source.zip) |
+| [ChatClean](https://github.com/worldw1/ChatClean) | [ScreenshotPlus](https://github.com/worldw1/ScreenshotPlus) | [InventorySearch](https://github.com/worldw1/InventorySearch) |
 | :---: | :---: | :---: |
-| [![ChatClean](https://raw.githubusercontent.com/worldw1/ChatClean/main/preview.gif)](https://github.com/worldw1/ChatClean/releases/latest) | [![ScreenshotPlus](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ScreenshotPlus.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ScreenshotPlus-1.0.0.jar) | [![InventorySearch](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/InventorySearch.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/InventorySearch-1.0.0.jar) |
+| [![ChatClean](https://raw.githubusercontent.com/worldw1/ChatClean/main/preview.gif)](https://github.com/worldw1/ChatClean/releases/latest) | [![ScreenshotPlus](https://raw.githubusercontent.com/worldw1/ScreenshotPlus/main/preview.gif)](https://github.com/worldw1/ScreenshotPlus/releases/latest) | [![InventorySearch](https://raw.githubusercontent.com/worldw1/InventorySearch/main/preview.gif)](https://github.com/worldw1/InventorySearch/releases/latest) |
 
 ### Exploration
 
-| [BiomeLens](https://github.com/worldw1/BiomeLens) | [ToolWarning · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ToolWarning-1.0.0-source.zip) | [FullbrightToggle](https://github.com/worldw1/FullbrightToggle) |
+| [BiomeLens](https://github.com/worldw1/BiomeLens) | [ToolWarning](https://github.com/worldw1/ToolWarning) | [FullbrightToggle](https://github.com/worldw1/FullbrightToggle) |
 | :---: | :---: | :---: |
-| [![BiomeLens](https://raw.githubusercontent.com/worldw1/BiomeLens/main/preview.gif)](https://github.com/worldw1/BiomeLens/releases/latest) | [![ToolWarning](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ToolWarning.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ToolWarning-1.0.0.jar) | [![FullbrightToggle](https://raw.githubusercontent.com/worldw1/FullbrightToggle/main/preview.gif)](https://github.com/worldw1/FullbrightToggle/releases/latest) |
+| [![BiomeLens](https://raw.githubusercontent.com/worldw1/BiomeLens/main/preview.gif)](https://github.com/worldw1/BiomeLens/releases/latest) | [![ToolWarning](https://raw.githubusercontent.com/worldw1/ToolWarning/main/preview.gif)](https://github.com/worldw1/ToolWarning/releases/latest) | [![FullbrightToggle](https://raw.githubusercontent.com/worldw1/FullbrightToggle/main/preview.gif)](https://github.com/worldw1/FullbrightToggle/releases/latest) |
 
 ## What I build
 
