@@ -36,11 +36,13 @@ I build small mods that work independently. Pick the ones you want, install [Fab
 
 ### New for exploring and building
 
-| Mod | In game | Download |
-| :-- | :-- | :-- |
-| [**LensDrift**](https://github.com/worldw1/LensDrift) | Hold C to zoom smoothly. Scroll to adjust the view. | [![Download LensDrift](https://img.shields.io/badge/JAR-1.0.0-95beff?style=flat-square&labelColor=19283e)](https://github.com/worldw1/LensDrift/raw/refs/heads/main/LensDrift-1.0.0.jar) |
-| [**MealMeter**](https://github.com/worldw1/MealMeter) | Preview hunger recovery and estimated saturation before eating. | [![Download MealMeter](https://img.shields.io/badge/JAR-1.0.0-ffcf72?style=flat-square&labelColor=19283e)](https://github.com/worldw1/MealMeter/raw/refs/heads/main/MealMeter-1.0.0.jar) |
-| [**StackSignal**](https://github.com/worldw1/StackSignal) | Check spare blocks before the stack in your hand runs out. | [![Download StackSignal](https://img.shields.io/badge/JAR-1.0.0-81dfc2?style=flat-square&labelColor=19283e)](https://github.com/worldw1/StackSignal/raw/refs/heads/main/StackSignal-1.0.0.jar) |
+| [LensDrift ↗](https://github.com/worldw1/LensDrift) | [MealMeter ↗](https://github.com/worldw1/MealMeter) | [StackSignal ↗](https://github.com/worldw1/StackSignal) |
+| :--- | :--- | :--- |
+| [![LensDrift animated preview](https://raw.githubusercontent.com/worldw1/worldw1/main/lensdrift.gif)](https://github.com/worldw1/LensDrift/releases/tag/v1.0.0) | [![MealMeter animated preview](https://raw.githubusercontent.com/worldw1/worldw1/main/mealmeter.gif)](https://github.com/worldw1/MealMeter/releases/tag/v1.0.0) | [![StackSignal animated preview](https://raw.githubusercontent.com/worldw1/worldw1/main/stacksignal.gif)](https://github.com/worldw1/StackSignal/releases/tag/v1.0.0) |
+| Hold C to zoom smoothly. Scroll to adjust the view. | Preview hunger recovery and estimated saturation before eating. | Check spare blocks before the stack in your hand runs out. |
+| [![Download LensDrift](https://img.shields.io/badge/JAR-1.0.0-95beff?style=flat-square&labelColor=19283e)](https://github.com/worldw1/LensDrift/releases/download/v1.0.0/LensDrift-1.0.0.jar) · [Source](https://github.com/worldw1/LensDrift/releases/download/v1.0.0/LensDrift-1.0.0-source.zip) | [![Download MealMeter](https://img.shields.io/badge/JAR-1.0.0-ffcf72?style=flat-square&labelColor=19283e)](https://github.com/worldw1/MealMeter/releases/download/v1.0.0/MealMeter-1.0.0.jar) · [Source](https://github.com/worldw1/MealMeter/releases/download/v1.0.0/MealMeter-1.0.0-source.zip) | [![Download StackSignal](https://img.shields.io/badge/JAR-1.0.0-81dfc2?style=flat-square&labelColor=19283e)](https://github.com/worldw1/StackSignal/releases/download/v1.0.0/StackSignal-1.0.0.jar) · [Source](https://github.com/worldw1/StackSignal/releases/download/v1.0.0/StackSignal-1.0.0-source.zip) |
+
+<sub>Animated illustrations with example values. Select a preview to open the release.</sub>
 
 ### Combat and performance
 
