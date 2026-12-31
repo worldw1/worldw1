@@ -54,6 +54,48 @@ I build small mods that work independently. Pick the ones you want, install [Fab
 
 <sub>Animated illustrations of ArmorGlance, CrystalTwirl and PaceHUD. Select a project to see its source and releases.</sub>
 
+## Fabric 1.21.11 · Client collection
+
+[All 18 JARs](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/worldw1-1.21.11-mods.zip) · [IntelliJ projects](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/worldw1-1.21.11-source.zip)
+
+Click an illustrated preview for the mod download or release. Requires Java 21 and Fabric API. Gameplay testing pending.
+
+### Crystal kit
+
+| [CrystalStock](https://github.com/worldw1/CrystalStock) | [TotemCount · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/TotemCount-1.0.0-source.zip) | [PearlPulse · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PearlPulse-1.0.0-source.zip) |
+| :---: | :---: | :---: |
+| [![CrystalStock](https://raw.githubusercontent.com/worldw1/CrystalStock/main/preview.gif)](https://github.com/worldw1/CrystalStock/releases/latest) | [![TotemCount](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/TotemCount.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/TotemCount-1.0.0.jar) | [![PearlPulse](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PearlPulse.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PearlPulse-1.0.0.jar) |
+
+### Combat timers and gear
+
+| [ShieldStatus · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ShieldStatus-1.0.0-source.zip) | [CombatClock](https://github.com/worldw1/CombatClock) | [PotionFlow · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PotionFlow-1.0.0-source.zip) |
+| :---: | :---: | :---: |
+| [![ShieldStatus](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ShieldStatus.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ShieldStatus-1.0.0.jar) | [![CombatClock](https://raw.githubusercontent.com/worldw1/CombatClock/main/preview.gif)](https://github.com/worldw1/CombatClock/releases/latest) | [![PotionFlow](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PotionFlow.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PotionFlow-1.0.0.jar) |
+
+### Visual effects
+
+| [HitTint · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/HitTint-1.0.0-source.zip) | [HandView · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/HandView-1.0.0-source.zip) | [PopEffects · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PopEffects-1.0.0-source.zip) |
+| :---: | :---: | :---: |
+| [![HitTint](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/HitTint.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/HitTint-1.0.0.jar) | [![HandView](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/HandView.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/HandView-1.0.0.jar) | [![PopEffects](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PopEffects.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/PopEffects-1.0.0.jar) |
+
+### Input and connection
+
+| [KeyPulse](https://github.com/worldw1/KeyPulse) | [BetterPing](https://github.com/worldw1/BetterPing) | [SmoothSwap · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/SmoothSwap-1.0.0-source.zip) |
+| :---: | :---: | :---: |
+| [![KeyPulse](https://raw.githubusercontent.com/worldw1/KeyPulse/main/preview.gif)](https://github.com/worldw1/KeyPulse/releases/latest) | [![BetterPing](https://raw.githubusercontent.com/worldw1/BetterPing/main/preview.gif)](https://github.com/worldw1/BetterPing/releases/latest) | [![SmoothSwap](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/SmoothSwap.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/SmoothSwap-1.0.0.jar) |
+
+### Everyday tools
+
+| [ChatClean](https://github.com/worldw1/ChatClean) | [ScreenshotPlus · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ScreenshotPlus-1.0.0-source.zip) | [InventorySearch · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/InventorySearch-1.0.0-source.zip) |
+| :---: | :---: | :---: |
+| [![ChatClean](https://raw.githubusercontent.com/worldw1/ChatClean/main/preview.gif)](https://github.com/worldw1/ChatClean/releases/latest) | [![ScreenshotPlus](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ScreenshotPlus.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ScreenshotPlus-1.0.0.jar) | [![InventorySearch](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/InventorySearch.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/InventorySearch-1.0.0.jar) |
+
+### Exploration
+
+| [BiomeLens](https://github.com/worldw1/BiomeLens) | [ToolWarning · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ToolWarning-1.0.0-source.zip) | [FullbrightToggle](https://github.com/worldw1/FullbrightToggle) |
+| :---: | :---: | :---: |
+| [![BiomeLens](https://raw.githubusercontent.com/worldw1/BiomeLens/main/preview.gif)](https://github.com/worldw1/BiomeLens/releases/latest) | [![ToolWarning](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ToolWarning.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/ToolWarning-1.0.0.jar) | [![FullbrightToggle](https://raw.githubusercontent.com/worldw1/FullbrightToggle/main/preview.gif)](https://github.com/worldw1/FullbrightToggle/releases/latest) |
+
 ## What I build
 
 **Minecraft plugins** · Custom Java features for servers, from gameplay mechanics to moderation tools.  
