@@ -62,9 +62,9 @@ Click an illustrated preview for the mod download or release. Requires Java 21 a
 
 ### Crystal kit
 
-| [CrystalStock](https://github.com/worldw1/CrystalStock) | [TotemCount · source](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/TotemCount-1.0.0-source.zip) | [PearlPulse](https://github.com/worldw1/PearlPulse) |
+| [CrystalStock](https://github.com/worldw1/CrystalStock) | [TotemCount](https://github.com/worldw1/TotemCount) | [PearlPulse](https://github.com/worldw1/PearlPulse) |
 | :---: | :---: | :---: |
-| [![CrystalStock](https://raw.githubusercontent.com/worldw1/CrystalStock/main/preview.gif)](https://github.com/worldw1/CrystalStock/releases/latest) | [![TotemCount](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/TotemCount.gif)](https://raw.githubusercontent.com/worldw1/worldw1/main/mods-1.21.11/TotemCount-1.0.0.jar) | [![PearlPulse](https://raw.githubusercontent.com/worldw1/PearlPulse/main/preview.gif)](https://github.com/worldw1/PearlPulse/releases/latest) |
+| [![CrystalStock](https://raw.githubusercontent.com/worldw1/CrystalStock/main/preview.gif)](https://github.com/worldw1/CrystalStock/releases/latest) | [![TotemCount](https://raw.githubusercontent.com/worldw1/TotemCount/main/preview.gif)](https://github.com/worldw1/TotemCount/releases/latest) | [![PearlPulse](https://raw.githubusercontent.com/worldw1/PearlPulse/main/preview.gif)](https://github.com/worldw1/PearlPulse/releases/latest) |
 
 ### Combat timers and gear
 
